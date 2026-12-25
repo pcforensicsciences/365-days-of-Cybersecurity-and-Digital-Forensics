@@ -2,142 +2,28 @@
 
 **Patrícia Costa** | MSc Forensic Sciences (FMUP) | [GitHub](https://github.com/pcforensicsciences)
 
----
+-## 📊 Current Progress
 
-## 🎯 Objective
-
-Document my learning journey in cybersecurity and digital forensics, aiming to work as a **Digital Forensics Analyst** in a cybercrime context.
-
-I combine a solid background in Forensic Sciences (ongoing MSc at FMUP) with practical technical skills in information security, networking, Linux, Python automation, and digital investigation—building a specialized profile for digital evidence analysis.
-
----
-
-## 📊 Current Progress
-
-| Area | Status | Days (goal) | Main Focus | Progress |
+| Area | Status | Sessions Completed | Main Focus | Progress |
 | :--- | :--- | :--- | :--- | :--- |
-| **Cybersecurity Fundamentals** | 🟢 In progress | 18 / 180 | Cisco Junior Analyst + ISC2 CC + Python | 10% |
-| **Digital Forensics** | 🟢 In progress | 2 / 180 | DFIR + OSINT + Autopsy | 1% |
+| **Cybersecurity Fundamentals** | 🟢 Active Focus (resumes Jan 9, 2027) | 17 / 180 | Cisco Junior Cybersecurity Analyst | Module 3 completed |
+| **Digital Forensics** | ⏸️ Queued (after Cisco / MSc) | 2 / 180 | DFIR + OSINT + Autopsy | Foundations started |
 
-> **Commitment:** 4–6 hours/week (flexible schedule alongside full-time work, MSc dissertation, and family). Consistency over intensity—small, verifiable steps count.
+> **Commitment:** **30 min/day** alongside full-time work (FMUP), MSc dissertation (**1h30/day**), and family. Resuming **January 9, 2027** after academic article deadlines. One focus at a time: finish **Cisco Junior Cybersecurity Analyst** first, then Python/freeCodeCamp and DFIR labs.
 
----
+### ✅ Completed Certifications & Milestones (2026)
+* 🎓 **Fundamentos de Cibersegurança** — NAU / CNCS *(June 2026)*
+* 🎓 **Introdução às Boas Práticas de Cibersegurança** — NAU / CNCS *(June 2026)*
+* 🎓 **Resposta a Incidentes de Segurança** — NAU / CNCS *(June 2026)*
+* 🐧 **Hands-on Lab:** Deployed a Linux Virtual Machine (VM) environment *(May 2026)*
 
-## 🔒 Track 1 – Cybersecurity Foundations
-
-**Status:** In progress (`Day 18/180`)
-
-**Objective:** Build solid foundations in networking, Linux, log analysis, and Python scripting to understand attack surfaces, system architecture, and security events from an investigative perspective.
-
-### Main Training & Certifications
-* 🎓 **freeCodeCamp** — 🟢 In Progress (*Scientific Computing with Python / Security Scripting*)
-* 🎓 **Cisco Junior Cybersecurity Analyst** — 🟢 In Progress (*Section 1.2.4*)
-* 🎓 **ISC2 Certified in Cybersecurity (CC)** — ⏳ Planned
-
-### Core Technical Skills
-* 🐍 **Python Automation:** Log parsing, file hashing (integrity verification), and data extraction
-* 🐧 **Linux Essentials & Networking:** Command line fluency and TCP/IP traffic analysis
-
-### ✅ Success Criteria — mapped to active courses
-*The point of each course below is to build a specific, checkable skill—not just "cover" a topic. Checked once I can do it without consulting notes.*
-
-**From Cisco Junior Cybersecurity Analyst (networking + SOC fundamentals):**
-- [ ] Explain the TCP handshake (`SYN`/`SYN-ACK`/`ACK`) and recognize it in a packet capture
-- [ ] Identify the OSI/TCP-IP layer a given protocol operates at (`DNS`, `HTTP`, `ARP`, `ICMP`)
-- [ ] Read a firewall/IDS log entry and identify source, destination, and rule triggered
-- [ ] Explain the difference between IDS and IPS, and where each sits in a network
-
-**From ISC2 CC (5 domains — security principles, IR/BC/DR, access control, network security, security operations):**
-- [ ] State the CIA triad and give a concrete example of a control for each
-- [ ] Explain the difference between incident response, business continuity, and disaster recovery
-- [ ] Describe the basic incident response lifecycle (*prepare → identify → contain → eradicate → recover → lessons learned*) — direct bridge to Track 2 forensic methodology
-- [ ] Explain least privilege and give an example of it misconfigured
-
-**From freeCodeCamp (Python / Security Scripting):**
-- [ ] Write a script that reads a log file line by line and extracts IPs via regex
-- [ ] Use a `dict`/`Counter` to tally event frequency (e.g., failed logins per IP)
-- [ ] Export structured results to CSV/JSON
-- [ ] Hash a file (MD5/SHA-256) and verify integrity programmatically — direct forensic use (evidence integrity)
-
-**From Linux Essentials & Networking (self-directed):**
-- [ ] Locate files modified in the last 24h on a system (`find`, `stat`)
-- [ ] List running processes and spot a suspicious one by anomalous CPU/network activity (`ps`, `top`, `lsof`, `ss`)
-- [ ] Filter relevant lines from a large log using `grep`/`awk`/`sed` combined
+### 📚 Active & Queued Training
+* 🎓 **Cisco Junior Cybersecurity Analyst** — 🟢 Active Focus *(Modules 1–3 completed; resuming Module 4)*
+* 🎓 **freeCodeCamp (Python / Security Scripting)** — ⏸️ Queued *(started Day 17; resumes after Cisco)*
+* 🎓 **ISC2 Certified in Cybersecurity (CC)** — ⏸️ Deferred *(Domain 1–2 done, Domain 3 at 50%; exam deferred until after MSc dissertation)*
+* 🎓 **Udemy DFIR Specialization** — ⏸️ Queued *(4 courses enrolled: Investigation Process, Computer Forensics Lab, Network Forensics, Hard Disk Forensics)*
 
 ---
 
-## 🔍 Track 2 – Digital Forensics & Digital Evidence Analysis ⭐ SPECIALIZATION
-
-**Status:** In progress (`Day 2/180`)
-
-**Objective:** Master digital forensic methodologies, chain of custody preservation, and data recovery techniques using professional DFIR tooling.
-
-### Active Study Areas
-* 🎓 **Udemy:** *Digital Forensics Investigation Process – The Big Picture* — 🟢 In Progress (*Methodology & Legal Concepts*)
-* ⚖️ **Digital Evidence Fundamentals:** Chain of custody and forensic reporting (FMUP alignment)
-* 💻 **File System Analysis:** Artifact parsing, data carving, and timeline reconstruction using Autopsy
-
-### ✅ Success Criteria — mapped to active study areas
-
-**From Udemy DFIR course (methodology & legal concepts):**
-- [ ] Explain chain of custody end-to-end and identify a break in it given a scenario
-- [ ] List the phases of a digital forensic investigation (*acquisition → preservation → analysis → reporting*) and what can invalidate evidence at each phase
-- [ ] Explain the difference between a forensic image and a simple file copy, and why it matters legally
-
-**From Autopsy / File System Analysis:**
-- [ ] Build a timeline of file creation/modification/access from a disk image
-- [ ] Recover a deleted file from unallocated space in a sample image
-- [ ] Extract and interpret browser history / registry artifacts relevant to a scenario
-
----
-
-## 📂 Featured Projects & Labs
-
-| Project / Lab | Description | Technologies / Tools | Status |
-| :--- | :--- | :--- | :--- |
-| **CyberSecurity Events Hub** | HTML page with cybersecurity events | HTML5 / CSS3 | ✅ Completed |
-| **Python Log Analyzer** | Script to parse security logs, hash inputs (SHA-256), and export JSON/CSV | Python | ⏳ Planned |
-| **Autopsy Disk Analysis Lab** | Forensic analysis of a disk image, data carving, and timeline report | Autopsy | ⏳ Planned |
-| **Wireshark Lab** | Network traffic capture and malicious packet analysis | Wireshark | ⏳ Planned |
-
----
-
-## 📂 Datasets & Sources (for upcoming labs)
-* **CFReDS (NIST)** — https://cfreds.nist.gov/ — disk/memory images for the Autopsy lab
-* **Digital Corpora** — https://digitalcorpora.org/ — disk images, memory dumps, scenario data
-* **Malware-Traffic-Analysis.net** — PCAP samples with known malicious traffic, for the Wireshark lab
-* **DFIR.training** — curated practice datasets and CTF-style exercises
-
-*(To be finalized as each lab starts — exact dataset/version noted in the corresponding Progress Log entry.)*
-
----
-
-## 📝 Progress Log
-
-Dated entries documenting concrete work done — not just topics covered. Keeps the `% progress` above honest.
-
-**Format:** `[YYYY-MM-DD] — Title`
-* **Did:** what was actually done (course section, exercise, script, case)
-* **Result:** outcome / what worked
-* **Stuck on / learned:** honest note on gaps or insights
-* **Next:** immediate next step
-
----
-
-## 📅 Monthly Recap
-* **Planned vs actual:** what the 180-day tracks projected vs what really happened
-* **Adjustment:** any change to pace or course order
-* **Confidence check:** which success criteria (above) are genuinely met, not just "covered"
-
----
-
-## 🧭 Target Certifications (beyond current courses)
-* **Mid-term:** GCFA or CHFI (core DFIR credentials, once Track 2 fundamentals are solid)
-* **Long-term (optional):** GNFA / GREM (network forensics / malware reverse engineering)
-
----
-
-> *"Digital forensic investigation requires dual competence: rigorous forensic knowledge (MSc) + solid technical skills (cybersecurity & automation). This repository documents the building of that technical foundation."*
-
-### ⚠️ Disclaimer
-All investigations and labs in this repository are performed on simulated, synthetic, or intentionally publicly-provided datasets, for educational purposes only. No real, private, or unauthorized data is used at any stage.
+## 📝 Study Journal
+Full dated session logs are kept in **[JOURNAL.md](./JOURNAL.md)** (currently covering **May – July 2026**, Days 1–17, resuming **January 9, 2027**).
